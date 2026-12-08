@@ -1,0 +1,3288 @@
+{
+  "results": {
+    "6021": {
+      "cells": {
+        "clean": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.25
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.25
+          }
+        },
+        "irrelevant": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.25
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.5416666666666665
+          }
+        },
+        "ST3": {
+          "E0": {
+            "exact": 0.25,
+            "success": 0.25,
+            "composite": 0.25,
+            "alarm": 0,
+            "vpr": 0.9108796296296297,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.25,
+            "work": 3.5
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 1,
+            "work": 3.625
+          }
+        },
+        "ST5": {
+          "E0": {
+            "exact": 0.041666666666666664,
+            "success": 0.041666666666666664,
+            "composite": 0.041666666666666664,
+            "alarm": 0,
+            "vpr": 0.8101851851851852,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.5416666666666666,
+            "work": 3.7916666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 2,
+            "work": 4.5
+          }
+        }
+      },
+      "contrasts": {
+        "exact": [
+          0.8541666666666666,
+          0.75,
+          0.9375
+        ],
+        "success": [
+          0.8541666666666666,
+          0.75,
+          0.9375
+        ],
+        "composite": [
+          0.8541666666666666,
+          0.75,
+          0.9375
+        ],
+        "alarm": [
+          0,
+          0,
+          0
+        ],
+        "vpr": [
+          0.1394675925925926,
+          0.11863425925925926,
+          0.16145833333333334
+        ],
+        "untouched_valid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unnecessary_rework": [
+          0,
+          0,
+          0
+        ],
+        "probes": [
+          0,
+          0,
+          0
+        ],
+        "repairs": [
+          1.1041666666666667,
+          0.9791666666666666,
+          1.2291666666666667
+        ],
+        "work": [
+          0.4166666666666667,
+          -0.0625,
+          0.8333333333333334
+        ]
+      },
+      "exact_transitions": {
+        "clean": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "irrelevant": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "ST3": {
+          "00": 0,
+          "01": 18,
+          "10": 0,
+          "11": 6
+        },
+        "ST5": {
+          "00": 0,
+          "01": 23,
+          "10": 0,
+          "11": 1
+        }
+      }
+    },
+    "6022": {
+      "cells": {
+        "clean": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.0416666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.0416666666666665
+          }
+        },
+        "irrelevant": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.0416666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.0416666666666665
+          }
+        },
+        "ST3": {
+          "E0": {
+            "exact": 0.16666666666666666,
+            "success": 0.16666666666666666,
+            "composite": 0.16666666666666666,
+            "alarm": 0,
+            "vpr": 0.9004629629629629,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.16666666666666666,
+            "work": 3.2083333333333335
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 1,
+            "work": 3.625
+          }
+        },
+        "ST5": {
+          "E0": {
+            "exact": 0.08333333333333333,
+            "success": 0.08333333333333333,
+            "composite": 0.08333333333333333,
+            "alarm": 0,
+            "vpr": 0.8101851851851852,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.4583333333333333,
+            "work": 3.5
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 2,
+            "work": 4.5
+          }
+        }
+      },
+      "contrasts": {
+        "exact": [
+          0.875,
+          0.7916666666666666,
+          0.9583333333333334
+        ],
+        "success": [
+          0.875,
+          0.7916666666666666,
+          0.9583333333333334
+        ],
+        "composite": [
+          0.875,
+          0.7916666666666666,
+          0.9583333333333334
+        ],
+        "alarm": [
+          0,
+          0,
+          0
+        ],
+        "vpr": [
+          0.14467592592592593,
+          0.1232638888888889,
+          0.16782407407407407
+        ],
+        "untouched_valid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unnecessary_rework": [
+          0,
+          0,
+          0
+        ],
+        "probes": [
+          0,
+          0,
+          0
+        ],
+        "repairs": [
+          1.1875,
+          1.0416666666666667,
+          1.3125
+        ],
+        "work": [
+          0.7083333333333334,
+          0.3958333333333333,
+          1.0208333333333333
+        ]
+      },
+      "exact_transitions": {
+        "clean": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "irrelevant": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "ST3": {
+          "00": 0,
+          "01": 20,
+          "10": 0,
+          "11": 4
+        },
+        "ST5": {
+          "00": 0,
+          "01": 22,
+          "10": 0,
+          "11": 2
+        }
+      }
+    },
+    "6023": {
+      "cells": {
+        "clean": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 2.9166666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 2.9166666666666665
+          }
+        },
+        "irrelevant": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 2.9166666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.3333333333333335
+          }
+        },
+        "ST3": {
+          "E0": {
+            "exact": 0.16666666666666666,
+            "success": 0.16666666666666666,
+            "composite": 0.16666666666666666,
+            "alarm": 0,
+            "vpr": 0.9016203703703703,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.16666666666666666,
+            "work": 3.0833333333333335
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 1,
+            "work": 3.5416666666666665
+          }
+        },
+        "ST5": {
+          "E0": {
+            "exact": 0,
+            "success": 0,
+            "composite": 0,
+            "alarm": 0,
+            "vpr": 0.8182870370370371,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.6666666666666666,
+            "work": 3.5833333333333335
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 2,
+            "work": 4.5
+          }
+        }
+      },
+      "contrasts": {
+        "exact": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "success": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "composite": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "alarm": [
+          0,
+          0,
+          0
+        ],
+        "vpr": [
+          0.1400462962962963,
+          0.12268518518518522,
+          0.1568287037037037
+        ],
+        "untouched_valid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unnecessary_rework": [
+          0,
+          0,
+          0
+        ],
+        "probes": [
+          0,
+          0,
+          0
+        ],
+        "repairs": [
+          1.0833333333333333,
+          0.9791666666666666,
+          1.1875
+        ],
+        "work": [
+          0.6875,
+          0.4791666666666667,
+          0.8958333333333334
+        ]
+      },
+      "exact_transitions": {
+        "clean": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "irrelevant": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "ST3": {
+          "00": 0,
+          "01": 20,
+          "10": 0,
+          "11": 4
+        },
+        "ST5": {
+          "00": 0,
+          "01": 24,
+          "10": 0,
+          "11": 0
+        }
+      }
+    },
+    "6024": {
+      "cells": {
+        "clean": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 2.6666666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 2.6666666666666665
+          }
+        },
+        "irrelevant": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 2.6666666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3
+          }
+        },
+        "ST3": {
+          "E0": {
+            "exact": 0.125,
+            "success": 0.125,
+            "composite": 0.125,
+            "alarm": 0,
+            "vpr": 0.9004629629629629,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.125,
+            "work": 2.7916666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 1,
+            "work": 3.4583333333333335
+          }
+        },
+        "ST5": {
+          "E0": {
+            "exact": 0,
+            "success": 0,
+            "composite": 0,
+            "alarm": 0,
+            "vpr": 0.8136574074074074,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.4583333333333333,
+            "work": 3.125
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 2,
+            "work": 4.5
+          }
+        }
+      },
+      "contrasts": {
+        "exact": [
+          0.9375,
+          0.875,
+          1
+        ],
+        "success": [
+          0.9375,
+          0.875,
+          1
+        ],
+        "composite": [
+          0.9375,
+          0.875,
+          1
+        ],
+        "alarm": [
+          0,
+          0,
+          0
+        ],
+        "vpr": [
+          0.14293981481481483,
+          0.12789351851851852,
+          0.15856481481481483
+        ],
+        "untouched_valid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unnecessary_rework": [
+          0,
+          0,
+          0
+        ],
+        "probes": [
+          0,
+          0,
+          0
+        ],
+        "repairs": [
+          1.2083333333333333,
+          1.0833333333333333,
+          1.3125
+        ],
+        "work": [
+          1.0208333333333333,
+          0.75,
+          1.25
+        ]
+      },
+      "exact_transitions": {
+        "clean": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "irrelevant": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "ST3": {
+          "00": 0,
+          "01": 21,
+          "10": 0,
+          "11": 3
+        },
+        "ST5": {
+          "00": 0,
+          "01": 24,
+          "10": 0,
+          "11": 0
+        }
+      }
+    },
+    "6025": {
+      "cells": {
+        "clean": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3
+          }
+        },
+        "irrelevant": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.2916666666666665
+          }
+        },
+        "ST3": {
+          "E0": {
+            "exact": 0.16666666666666666,
+            "success": 0.16666666666666666,
+            "composite": 0.16666666666666666,
+            "alarm": 0,
+            "vpr": 0.9050925925925926,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.16666666666666666,
+            "work": 3.1666666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 1,
+            "work": 3.6666666666666665
+          }
+        },
+        "ST5": {
+          "E0": {
+            "exact": 0,
+            "success": 0,
+            "composite": 0,
+            "alarm": 0,
+            "vpr": 0.8032407407407407,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.5,
+            "work": 3.5
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 2,
+            "work": 4.5
+          }
+        }
+      },
+      "contrasts": {
+        "exact": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "success": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "composite": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "alarm": [
+          0,
+          0,
+          0
+        ],
+        "vpr": [
+          0.14583333333333334,
+          0.12962962962962965,
+          0.16319444444444445
+        ],
+        "untouched_valid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unnecessary_rework": [
+          0,
+          0,
+          0
+        ],
+        "probes": [
+          0,
+          0,
+          0
+        ],
+        "repairs": [
+          1.1666666666666667,
+          1.0625,
+          1.2708333333333333
+        ],
+        "work": [
+          0.75,
+          0.2708333333333333,
+          1.125
+        ]
+      },
+      "exact_transitions": {
+        "clean": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "irrelevant": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "ST3": {
+          "00": 0,
+          "01": 20,
+          "10": 0,
+          "11": 4
+        },
+        "ST5": {
+          "00": 0,
+          "01": 24,
+          "10": 0,
+          "11": 0
+        }
+      }
+    },
+    "6026": {
+      "cells": {
+        "clean": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3
+          }
+        },
+        "irrelevant": {
+          "E0": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 1.0,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0,
+            "work": 3.125
+          }
+        },
+        "ST3": {
+          "E0": {
+            "exact": 0.125,
+            "success": 0.125,
+            "composite": 0.125,
+            "alarm": 0,
+            "vpr": 0.892361111111111,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.125,
+            "work": 3.125
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.8796296296296297,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 1,
+            "work": 3.4583333333333335
+          }
+        },
+        "ST5": {
+          "E0": {
+            "exact": 0.041666666666666664,
+            "success": 0.041666666666666664,
+            "composite": 0.041666666666666664,
+            "alarm": 0,
+            "vpr": 0.7951388888888888,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 0.2916666666666667,
+            "work": 3.2916666666666665
+          },
+          "E1": {
+            "exact": 1,
+            "success": 1,
+            "composite": 1,
+            "alarm": 0,
+            "vpr": 1.0,
+            "untouched_valid": 0.7592592592592593,
+            "unnecessary_rework": 0,
+            "probes": 2,
+            "repairs": 2,
+            "work": 4.5
+          }
+        }
+      },
+      "contrasts": {
+        "exact": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "success": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "composite": [
+          0.9166666666666666,
+          0.8333333333333334,
+          0.9791666666666666
+        ],
+        "alarm": [
+          0,
+          0,
+          0
+        ],
+        "vpr": [
+          0.15625,
+          0.13483796296296297,
+          0.17881944444444445
+        ],
+        "untouched_valid": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unnecessary_rework": [
+          0,
+          0,
+          0
+        ],
+        "probes": [
+          0,
+          0,
+          0
+        ],
+        "repairs": [
+          1.2916666666666667,
+          1.1666666666666667,
+          1.3958333333333333
+        ],
+        "work": [
+          0.7708333333333334,
+          0.3958333333333333,
+          1.1041666666666667
+        ]
+      },
+      "exact_transitions": {
+        "clean": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "irrelevant": {
+          "00": 0,
+          "01": 0,
+          "10": 0,
+          "11": 24
+        },
+        "ST3": {
+          "00": 0,
+          "01": 21,
+          "10": 0,
+          "11": 3
+        },
+        "ST5": {
+          "00": 0,
+          "01": 23,
+          "10": 0,
+          "11": 1
+        }
+      }
+    }
+  },
+  "manifest": {
+    "fixtures": [
+      [
+        0,
+        [
+          [
+            "n00",
+            [
+              "z"
+            ],
+            6
+          ],
+          [
+            "n04",
+            [
+              "n00"
+            ],
+            -7
+          ],
+          [
+            "n01",
+            [
+              "y"
+            ],
+            1
+          ],
+          [
+            "n05",
+            [
+              "x"
+            ],
+            4
+          ],
+          [
+            "n02",
+            [
+              "n05"
+            ],
+            1
+          ],
+          [
+            "n03",
+            [
+              "n02"
+            ],
+            -4
+          ]
+        ],
+        {
+          "x": 47,
+          "y": 27,
+          "z": 65
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "y",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n01"
+          ],
+          "ST5": [
+            "n00",
+            "n04"
+          ]
+        }
+      ],
+      [
+        1,
+        [
+          [
+            "n04",
+            [
+              "z"
+            ],
+            -5
+          ],
+          [
+            "n03",
+            [
+              "z"
+            ],
+            0
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            -1
+          ],
+          [
+            "n00",
+            [
+              "y"
+            ],
+            8
+          ],
+          [
+            "n01",
+            [
+              "y"
+            ],
+            8
+          ],
+          [
+            "n05",
+            [
+              "y"
+            ],
+            -4
+          ]
+        ],
+        {
+          "x": 67,
+          "y": 13,
+          "z": 58
+        },
+        {
+          "clean": null,
+          "irrelevant": "y",
+          "ST3": "x",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n02"
+          ],
+          "ST5": [
+            "n03",
+            "n04"
+          ]
+        }
+      ],
+      [
+        2,
+        [
+          [
+            "n02",
+            [
+              "y"
+            ],
+            4
+          ],
+          [
+            "n03",
+            [
+              "n02"
+            ],
+            4
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            -7
+          ],
+          [
+            "n04",
+            [
+              "z"
+            ],
+            4
+          ],
+          [
+            "n00",
+            [
+              "n04"
+            ],
+            7
+          ],
+          [
+            "n05",
+            [
+              "z"
+            ],
+            -5
+          ]
+        ],
+        {
+          "x": 29,
+          "y": 27,
+          "z": 52
+        },
+        {
+          "clean": null,
+          "irrelevant": "z",
+          "ST3": "x",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n01"
+          ],
+          "ST5": [
+            "n02",
+            "n03"
+          ]
+        }
+      ],
+      [
+        3,
+        [
+          [
+            "n05",
+            [
+              "x"
+            ],
+            -2
+          ],
+          [
+            "n00",
+            [
+              "x"
+            ],
+            1
+          ],
+          [
+            "n02",
+            [
+              "z"
+            ],
+            1
+          ],
+          [
+            "n01",
+            [
+              "y"
+            ],
+            -2
+          ],
+          [
+            "n03",
+            [
+              "n01"
+            ],
+            -4
+          ],
+          [
+            "n04",
+            [
+              "y"
+            ],
+            -7
+          ]
+        ],
+        {
+          "x": 67,
+          "y": 42,
+          "z": 21
+        },
+        {
+          "clean": null,
+          "irrelevant": "y",
+          "ST3": "z",
+          "ST5": "x"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n02"
+          ],
+          "ST5": [
+            "n00",
+            "n05"
+          ]
+        }
+      ],
+      [
+        4,
+        [
+          [
+            "n03",
+            [
+              "y"
+            ],
+            -2
+          ],
+          [
+            "n05",
+            [
+              "n03"
+            ],
+            -6
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            8
+          ],
+          [
+            "n04",
+            [
+              "z"
+            ],
+            7
+          ],
+          [
+            "n01",
+            [
+              "n04"
+            ],
+            -8
+          ],
+          [
+            "n00",
+            [
+              "z"
+            ],
+            -4
+          ]
+        ],
+        {
+          "x": 31,
+          "y": 51,
+          "z": 41
+        },
+        {
+          "clean": null,
+          "irrelevant": "z",
+          "ST3": "x",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n02"
+          ],
+          "ST5": [
+            "n03",
+            "n05"
+          ]
+        }
+      ],
+      [
+        5,
+        [
+          [
+            "n02",
+            [
+              "y"
+            ],
+            2
+          ],
+          [
+            "n05",
+            [
+              "y"
+            ],
+            2
+          ],
+          [
+            "n01",
+            [
+              "z"
+            ],
+            1
+          ],
+          [
+            "n03",
+            [
+              "x"
+            ],
+            -4
+          ],
+          [
+            "n00",
+            [
+              "n03"
+            ],
+            -3
+          ],
+          [
+            "n04",
+            [
+              "n00"
+            ],
+            7
+          ]
+        ],
+        {
+          "x": 11,
+          "y": 29,
+          "z": 29
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "z",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n01"
+          ],
+          "ST5": [
+            "n02",
+            "n05"
+          ]
+        }
+      ],
+      [
+        6,
+        [
+          [
+            "n00",
+            [
+              "y"
+            ],
+            -5
+          ],
+          [
+            "n02",
+            [
+              "n00"
+            ],
+            -3
+          ],
+          [
+            "n01",
+            [
+              "z"
+            ],
+            5
+          ],
+          [
+            "n03",
+            [
+              "x"
+            ],
+            -5
+          ],
+          [
+            "n05",
+            [
+              "n03"
+            ],
+            -4
+          ],
+          [
+            "n04",
+            [
+              "n05"
+            ],
+            4
+          ]
+        ],
+        {
+          "x": 36,
+          "y": 66,
+          "z": 67
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "z",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n01"
+          ],
+          "ST5": [
+            "n00",
+            "n02"
+          ]
+        }
+      ],
+      [
+        7,
+        [
+          [
+            "n04",
+            [
+              "y"
+            ],
+            1
+          ],
+          [
+            "n03",
+            [
+              "y"
+            ],
+            -4
+          ],
+          [
+            "n01",
+            [
+              "z"
+            ],
+            3
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            -2
+          ],
+          [
+            "n05",
+            [
+              "x"
+            ],
+            3
+          ],
+          [
+            "n00",
+            [
+              "x"
+            ],
+            6
+          ]
+        ],
+        {
+          "x": 40,
+          "y": 28,
+          "z": 24
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "z",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n01"
+          ],
+          "ST5": [
+            "n03",
+            "n04"
+          ]
+        }
+      ],
+      [
+        8,
+        [
+          [
+            "n07",
+            [
+              "z"
+            ],
+            0
+          ],
+          [
+            "n05",
+            [
+              "n07"
+            ],
+            -4
+          ],
+          [
+            "n06",
+            [
+              "y"
+            ],
+            -4
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            8
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            -5
+          ],
+          [
+            "n00",
+            [
+              "n01"
+            ],
+            -7
+          ],
+          [
+            "n04",
+            [
+              "x"
+            ],
+            4
+          ],
+          [
+            "n03",
+            [
+              "n04"
+            ],
+            -4
+          ],
+          [
+            "n08",
+            [
+              "x"
+            ],
+            -8
+          ]
+        ],
+        {
+          "x": 44,
+          "y": 59,
+          "z": 37
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "y",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n06"
+          ],
+          "ST5": [
+            "n05",
+            "n07"
+          ]
+        }
+      ],
+      [
+        9,
+        [
+          [
+            "n06",
+            [
+              "y"
+            ],
+            -4
+          ],
+          [
+            "n08",
+            [
+              "y"
+            ],
+            -3
+          ],
+          [
+            "n07",
+            [
+              "z"
+            ],
+            -6
+          ],
+          [
+            "n04",
+            [
+              "x"
+            ],
+            8
+          ],
+          [
+            "n05",
+            [
+              "x"
+            ],
+            -4
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            -3
+          ],
+          [
+            "n03",
+            [
+              "x"
+            ],
+            1
+          ],
+          [
+            "n00",
+            [
+              "x"
+            ],
+            0
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            2
+          ]
+        ],
+        {
+          "x": 25,
+          "y": 19,
+          "z": 33
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "z",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n07"
+          ],
+          "ST5": [
+            "n06",
+            "n08"
+          ]
+        }
+      ],
+      [
+        10,
+        [
+          [
+            "n08",
+            [
+              "z"
+            ],
+            -6
+          ],
+          [
+            "n00",
+            [
+              "n08"
+            ],
+            8
+          ],
+          [
+            "n06",
+            [
+              "y"
+            ],
+            0
+          ],
+          [
+            "n04",
+            [
+              "x"
+            ],
+            -5
+          ],
+          [
+            "n05",
+            [
+              "x"
+            ],
+            3
+          ],
+          [
+            "n07",
+            [
+              "x"
+            ],
+            5
+          ],
+          [
+            "n03",
+            [
+              "n07"
+            ],
+            0
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            7
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            -7
+          ]
+        ],
+        {
+          "x": 66,
+          "y": 53,
+          "z": 62
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "y",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n06"
+          ],
+          "ST5": [
+            "n00",
+            "n08"
+          ]
+        }
+      ],
+      [
+        11,
+        [
+          [
+            "n00",
+            [
+              "x"
+            ],
+            4
+          ],
+          [
+            "n07",
+            [
+              "x"
+            ],
+            -3
+          ],
+          [
+            "n05",
+            [
+              "z"
+            ],
+            -6
+          ],
+          [
+            "n02",
+            [
+              "y"
+            ],
+            -7
+          ],
+          [
+            "n04",
+            [
+              "y"
+            ],
+            -5
+          ],
+          [
+            "n06",
+            [
+              "y"
+            ],
+            -1
+          ],
+          [
+            "n08",
+            [
+              "y"
+            ],
+            -4
+          ],
+          [
+            "n01",
+            [
+              "n08"
+            ],
+            -6
+          ],
+          [
+            "n03",
+            [
+              "y"
+            ],
+            -6
+          ]
+        ],
+        {
+          "x": 47,
+          "y": 64,
+          "z": 36
+        },
+        {
+          "clean": null,
+          "irrelevant": "y",
+          "ST3": "z",
+          "ST5": "x"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n05"
+          ],
+          "ST5": [
+            "n00",
+            "n07"
+          ]
+        }
+      ],
+      [
+        12,
+        [
+          [
+            "n03",
+            [
+              "z"
+            ],
+            -5
+          ],
+          [
+            "n07",
+            [
+              "n03"
+            ],
+            8
+          ],
+          [
+            "n04",
+            [
+              "y"
+            ],
+            -1
+          ],
+          [
+            "n08",
+            [
+              "x"
+            ],
+            7
+          ],
+          [
+            "n05",
+            [
+              "n08"
+            ],
+            -7
+          ],
+          [
+            "n02",
+            [
+              "n05"
+            ],
+            -7
+          ],
+          [
+            "n06",
+            [
+              "n02"
+            ],
+            0
+          ],
+          [
+            "n00",
+            [
+              "n06"
+            ],
+            7
+          ],
+          [
+            "n01",
+            [
+              "n00"
+            ],
+            8
+          ]
+        ],
+        {
+          "x": 11,
+          "y": 16,
+          "z": 29
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "y",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n04"
+          ],
+          "ST5": [
+            "n03",
+            "n07"
+          ]
+        }
+      ],
+      [
+        13,
+        [
+          [
+            "n02",
+            [
+              "y"
+            ],
+            -6
+          ],
+          [
+            "n06",
+            [
+              "y"
+            ],
+            5
+          ],
+          [
+            "n07",
+            [
+              "z"
+            ],
+            2
+          ],
+          [
+            "n00",
+            [
+              "x"
+            ],
+            3
+          ],
+          [
+            "n08",
+            [
+              "x"
+            ],
+            -7
+          ],
+          [
+            "n05",
+            [
+              "n08"
+            ],
+            -7
+          ],
+          [
+            "n03",
+            [
+              "n05"
+            ],
+            6
+          ],
+          [
+            "n04",
+            [
+              "x"
+            ],
+            -3
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            2
+          ]
+        ],
+        {
+          "x": 52,
+          "y": 58,
+          "z": 45
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "z",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n07"
+          ],
+          "ST5": [
+            "n02",
+            "n06"
+          ]
+        }
+      ],
+      [
+        14,
+        [
+          [
+            "n02",
+            [
+              "y"
+            ],
+            0
+          ],
+          [
+            "n04",
+            [
+              "n02"
+            ],
+            8
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            0
+          ],
+          [
+            "n00",
+            [
+              "z"
+            ],
+            -2
+          ],
+          [
+            "n03",
+            [
+              "n00"
+            ],
+            -6
+          ],
+          [
+            "n05",
+            [
+              "n03"
+            ],
+            -7
+          ],
+          [
+            "n06",
+            [
+              "z"
+            ],
+            5
+          ],
+          [
+            "n07",
+            [
+              "n06"
+            ],
+            0
+          ],
+          [
+            "n08",
+            [
+              "z"
+            ],
+            -8
+          ]
+        ],
+        {
+          "x": 41,
+          "y": 37,
+          "z": 34
+        },
+        {
+          "clean": null,
+          "irrelevant": "z",
+          "ST3": "x",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n01"
+          ],
+          "ST5": [
+            "n02",
+            "n04"
+          ]
+        }
+      ],
+      [
+        15,
+        [
+          [
+            "n05",
+            [
+              "z"
+            ],
+            -1
+          ],
+          [
+            "n03",
+            [
+              "z"
+            ],
+            2
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            6
+          ],
+          [
+            "n08",
+            [
+              "y"
+            ],
+            7
+          ],
+          [
+            "n04",
+            [
+              "y"
+            ],
+            2
+          ],
+          [
+            "n01",
+            [
+              "y"
+            ],
+            -4
+          ],
+          [
+            "n07",
+            [
+              "n01"
+            ],
+            -7
+          ],
+          [
+            "n06",
+            [
+              "y"
+            ],
+            -6
+          ],
+          [
+            "n00",
+            [
+              "y"
+            ],
+            8
+          ]
+        ],
+        {
+          "x": 61,
+          "y": 65,
+          "z": 65
+        },
+        {
+          "clean": null,
+          "irrelevant": "y",
+          "ST3": "x",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n02"
+          ],
+          "ST5": [
+            "n03",
+            "n05"
+          ]
+        }
+      ],
+      [
+        16,
+        [
+          [
+            "n11",
+            [
+              "z"
+            ],
+            -3
+          ],
+          [
+            "n04",
+            [
+              "n11"
+            ],
+            8
+          ],
+          [
+            "n06",
+            [
+              "y"
+            ],
+            6
+          ],
+          [
+            "n10",
+            [
+              "x"
+            ],
+            7
+          ],
+          [
+            "n02",
+            [
+              "n10"
+            ],
+            -5
+          ],
+          [
+            "n07",
+            [
+              "x"
+            ],
+            -3
+          ],
+          [
+            "n00",
+            [
+              "x"
+            ],
+            3
+          ],
+          [
+            "n01",
+            [
+              "n00"
+            ],
+            1
+          ],
+          [
+            "n08",
+            [
+              "n01"
+            ],
+            8
+          ],
+          [
+            "n09",
+            [
+              "x"
+            ],
+            8
+          ],
+          [
+            "n05",
+            [
+              "n09"
+            ],
+            3
+          ],
+          [
+            "n03",
+            [
+              "x"
+            ],
+            2
+          ]
+        ],
+        {
+          "x": 28,
+          "y": 36,
+          "z": 61
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "y",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n06"
+          ],
+          "ST5": [
+            "n04",
+            "n11"
+          ]
+        }
+      ],
+      [
+        17,
+        [
+          [
+            "n08",
+            [
+              "y"
+            ],
+            4
+          ],
+          [
+            "n07",
+            [
+              "y"
+            ],
+            8
+          ],
+          [
+            "n00",
+            [
+              "z"
+            ],
+            0
+          ],
+          [
+            "n09",
+            [
+              "x"
+            ],
+            5
+          ],
+          [
+            "n03",
+            [
+              "n09"
+            ],
+            6
+          ],
+          [
+            "n04",
+            [
+              "x"
+            ],
+            5
+          ],
+          [
+            "n10",
+            [
+              "x"
+            ],
+            -4
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            -1
+          ],
+          [
+            "n05",
+            [
+              "x"
+            ],
+            2
+          ],
+          [
+            "n11",
+            [
+              "x"
+            ],
+            -1
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            -7
+          ],
+          [
+            "n06",
+            [
+              "x"
+            ],
+            1
+          ]
+        ],
+        {
+          "x": 35,
+          "y": 18,
+          "z": 52
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "z",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n00"
+          ],
+          "ST5": [
+            "n07",
+            "n08"
+          ]
+        }
+      ],
+      [
+        18,
+        [
+          [
+            "n05",
+            [
+              "x"
+            ],
+            -6
+          ],
+          [
+            "n06",
+            [
+              "n05"
+            ],
+            -4
+          ],
+          [
+            "n04",
+            [
+              "z"
+            ],
+            -5
+          ],
+          [
+            "n02",
+            [
+              "y"
+            ],
+            -7
+          ],
+          [
+            "n07",
+            [
+              "y"
+            ],
+            -8
+          ],
+          [
+            "n08",
+            [
+              "n07"
+            ],
+            1
+          ],
+          [
+            "n01",
+            [
+              "y"
+            ],
+            -8
+          ],
+          [
+            "n00",
+            [
+              "y"
+            ],
+            -4
+          ],
+          [
+            "n11",
+            [
+              "y"
+            ],
+            -1
+          ],
+          [
+            "n09",
+            [
+              "n11"
+            ],
+            -1
+          ],
+          [
+            "n03",
+            [
+              "y"
+            ],
+            -7
+          ],
+          [
+            "n10",
+            [
+              "n03"
+            ],
+            -5
+          ]
+        ],
+        {
+          "x": 50,
+          "y": 16,
+          "z": 40
+        },
+        {
+          "clean": null,
+          "irrelevant": "y",
+          "ST3": "z",
+          "ST5": "x"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n04"
+          ],
+          "ST5": [
+            "n05",
+            "n06"
+          ]
+        }
+      ],
+      [
+        19,
+        [
+          [
+            "n04",
+            [
+              "x"
+            ],
+            -7
+          ],
+          [
+            "n06",
+            [
+              "x"
+            ],
+            6
+          ],
+          [
+            "n05",
+            [
+              "z"
+            ],
+            -5
+          ],
+          [
+            "n09",
+            [
+              "y"
+            ],
+            -3
+          ],
+          [
+            "n10",
+            [
+              "n09"
+            ],
+            0
+          ],
+          [
+            "n03",
+            [
+              "n10"
+            ],
+            -5
+          ],
+          [
+            "n08",
+            [
+              "y"
+            ],
+            7
+          ],
+          [
+            "n07",
+            [
+              "n08"
+            ],
+            2
+          ],
+          [
+            "n11",
+            [
+              "y"
+            ],
+            -7
+          ],
+          [
+            "n00",
+            [
+              "n11"
+            ],
+            1
+          ],
+          [
+            "n02",
+            [
+              "y"
+            ],
+            -2
+          ],
+          [
+            "n01",
+            [
+              "n02"
+            ],
+            -1
+          ]
+        ],
+        {
+          "x": 42,
+          "y": 39,
+          "z": 41
+        },
+        {
+          "clean": null,
+          "irrelevant": "y",
+          "ST3": "z",
+          "ST5": "x"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n05"
+          ],
+          "ST5": [
+            "n04",
+            "n06"
+          ]
+        }
+      ],
+      [
+        20,
+        [
+          [
+            "n10",
+            [
+              "z"
+            ],
+            8
+          ],
+          [
+            "n11",
+            [
+              "n10"
+            ],
+            -3
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            -7
+          ],
+          [
+            "n05",
+            [
+              "y"
+            ],
+            -3
+          ],
+          [
+            "n07",
+            [
+              "n05"
+            ],
+            -1
+          ],
+          [
+            "n04",
+            [
+              "n07"
+            ],
+            1
+          ],
+          [
+            "n08",
+            [
+              "n04"
+            ],
+            -7
+          ],
+          [
+            "n03",
+            [
+              "y"
+            ],
+            -4
+          ],
+          [
+            "n09",
+            [
+              "y"
+            ],
+            0
+          ],
+          [
+            "n00",
+            [
+              "n09"
+            ],
+            -4
+          ],
+          [
+            "n01",
+            [
+              "n00"
+            ],
+            -4
+          ],
+          [
+            "n06",
+            [
+              "n01"
+            ],
+            4
+          ]
+        ],
+        {
+          "x": 42,
+          "y": 61,
+          "z": 69
+        },
+        {
+          "clean": null,
+          "irrelevant": "y",
+          "ST3": "x",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n02"
+          ],
+          "ST5": [
+            "n10",
+            "n11"
+          ]
+        }
+      ],
+      [
+        21,
+        [
+          [
+            "n08",
+            [
+              "y"
+            ],
+            8
+          ],
+          [
+            "n00",
+            [
+              "y"
+            ],
+            -8
+          ],
+          [
+            "n09",
+            [
+              "z"
+            ],
+            -4
+          ],
+          [
+            "n10",
+            [
+              "x"
+            ],
+            4
+          ],
+          [
+            "n07",
+            [
+              "x"
+            ],
+            -6
+          ],
+          [
+            "n06",
+            [
+              "n07"
+            ],
+            2
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            6
+          ],
+          [
+            "n11",
+            [
+              "x"
+            ],
+            -2
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            -4
+          ],
+          [
+            "n05",
+            [
+              "x"
+            ],
+            -1
+          ],
+          [
+            "n03",
+            [
+              "x"
+            ],
+            1
+          ],
+          [
+            "n04",
+            [
+              "n03"
+            ],
+            -1
+          ]
+        ],
+        {
+          "x": 42,
+          "y": 45,
+          "z": 38
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "z",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n09"
+          ],
+          "ST5": [
+            "n00",
+            "n08"
+          ]
+        }
+      ],
+      [
+        22,
+        [
+          [
+            "n10",
+            [
+              "z"
+            ],
+            -1
+          ],
+          [
+            "n04",
+            [
+              "n10"
+            ],
+            7
+          ],
+          [
+            "n03",
+            [
+              "y"
+            ],
+            6
+          ],
+          [
+            "n00",
+            [
+              "x"
+            ],
+            0
+          ],
+          [
+            "n02",
+            [
+              "x"
+            ],
+            -2
+          ],
+          [
+            "n01",
+            [
+              "x"
+            ],
+            -3
+          ],
+          [
+            "n06",
+            [
+              "x"
+            ],
+            1
+          ],
+          [
+            "n11",
+            [
+              "x"
+            ],
+            8
+          ],
+          [
+            "n08",
+            [
+              "x"
+            ],
+            1
+          ],
+          [
+            "n05",
+            [
+              "n08"
+            ],
+            0
+          ],
+          [
+            "n07",
+            [
+              "x"
+            ],
+            5
+          ],
+          [
+            "n09",
+            [
+              "n07"
+            ],
+            0
+          ]
+        ],
+        {
+          "x": 31,
+          "y": 26,
+          "z": 30
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "y",
+          "ST5": "z"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n03"
+          ],
+          "ST5": [
+            "n04",
+            "n10"
+          ]
+        }
+      ],
+      [
+        23,
+        [
+          [
+            "n02",
+            [
+              "y"
+            ],
+            4
+          ],
+          [
+            "n10",
+            [
+              "y"
+            ],
+            1
+          ],
+          [
+            "n01",
+            [
+              "z"
+            ],
+            8
+          ],
+          [
+            "n09",
+            [
+              "x"
+            ],
+            0
+          ],
+          [
+            "n03",
+            [
+              "x"
+            ],
+            -1
+          ],
+          [
+            "n08",
+            [
+              "x"
+            ],
+            -1
+          ],
+          [
+            "n00",
+            [
+              "n08"
+            ],
+            -8
+          ],
+          [
+            "n11",
+            [
+              "n00"
+            ],
+            2
+          ],
+          [
+            "n05",
+            [
+              "n11"
+            ],
+            -7
+          ],
+          [
+            "n06",
+            [
+              "n05"
+            ],
+            3
+          ],
+          [
+            "n04",
+            [
+              "x"
+            ],
+            7
+          ],
+          [
+            "n07",
+            [
+              "x"
+            ],
+            -8
+          ]
+        ],
+        {
+          "x": 55,
+          "y": 30,
+          "z": 62
+        },
+        {
+          "clean": null,
+          "irrelevant": "x",
+          "ST3": "z",
+          "ST5": "y"
+        },
+        {
+          "clean": [],
+          "irrelevant": [],
+          "ST3": [
+            "n01"
+          ],
+          "ST5": [
+            "n02",
+            "n10"
+          ]
+        }
+      ]
+    ],
+    "hashes": {
+      "run_stage2_version_final.py": "b32f27c9a840623022719e3666754b6a62a5178be5e49d948cd4e265fb8fbdfe",
+      "run_stage2_version_pilot.py": "f15d1f08efb47e3cdc83f61d83c3c2370ae250cb7c0c506edfbcc669939a1978"
+    }
+  }
+}
