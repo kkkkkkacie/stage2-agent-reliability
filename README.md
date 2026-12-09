@@ -11,6 +11,8 @@ tags:
 
 # Stage 2 · Agent Reliability / 长程 Agent 可靠性
 
+[Research series / 研究系列：001 → 002 → 003](RESEARCH-SERIES.md)
+
 **v1.0.0 · kkkkkkacie · Public research manuscript and synthetic artifact, not peer reviewed.**
 
 [中文论文](paper/paper.zh.md) · [English manuscript](paper/paper.en.md) · [实验协议 / Protocol](protocol/protocol.md) · [复现与字段 / Reproduction and schema](docs/reproducibility.md)
