@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the fixed Study 002 research artifact identified by the release URL and commit below."
+type: dataset
+title: "From Completion Verification to Failure Localization: How State Evidence Shapes Recovery Quality in Long-Horizon Agents — synthetic version-evidence traces"
+authors:
+  - given-names: Kacie
+    family-names: Wong
+    email: wongkacie0@gmail.com
+url: "https://github.com/kkkkkkacie/stage2-agent-reliability/releases/tag/v1.0.0"
+commit: 5167e91d64418dc6169d85c71325977df4bb33ef
+license: CC-BY-4.0

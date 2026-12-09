@@ -1,6 +1,8 @@
 # From Completion Verification to Failure Localization: How State Evidence Shapes Recovery Quality in Long-Horizon Agents
 
-kkkkkkacie · Independent research · Stage 2 v1.0.0 · 2026-12-09 · Not peer reviewed
+Kacie Wong · Independent Researcher · AI Agent Reliability Lab · wongkacie0@gmail.com
+
+Disclosure revision. Based on the manuscript accompanying Stage 2 Research Release v1.0.0. Not peer reviewed. Kacie Wong guided the research direction and methodology and reviewed the interpretation.
 
 ## Abstract
 
